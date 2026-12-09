@@ -2,17 +2,17 @@ import type {Metadata} from 'next';
 import './globals.css'; // Global styles
 
 export const metadata: Metadata = {
-  title: 'My Google AI Studio App',
-  description: 'An application built with Google AI Studio.',
+  title: 'Workspace Shell',
+  description: 'Initial repository shell prepared for pushing to GitHub and unpacking grok-workspace-5-fixed.zip.',
   openGraph: {
-    title: 'My Google AI Studio App',
-    description: 'An application built with Google AI Studio.',
+    title: 'Workspace Shell',
+    description: 'Initial repository shell prepared for pushing to GitHub and unpacking grok-workspace-5-fixed.zip.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'My Google AI Studio App',
-    description: 'An application built with Google AI Studio.',
+    title: 'Workspace Shell',
+    description: 'Initial repository shell prepared for pushing to GitHub and unpacking grok-workspace-5-fixed.zip.',
   },
 };
 

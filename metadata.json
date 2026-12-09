@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Workspace Shell",
+  "description": "Initial repository shell prepared for pushing to GitHub and unpacking grok-workspace-5-fixed.zip.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
